@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@shifty/rider": "workspace:*",
-    "better-auth": "1.7.15",
+    "better-auth": "1.7.16",
     "drizzle-orm": "0.45.4",
     "hono": "4.13.16",
     "pg": "8.23.1"
